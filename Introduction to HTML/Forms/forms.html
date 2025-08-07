@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS</title>
+    <style>
+        form {
+            width:300px;
+
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input,textarea,select {
+            width:50%;
+            margin-top: 10px;
+            padding: 10px;
+    
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+    </style>
+    
+    
+
+
+
+
+</head>
+<body>
+   <h1>Registration form</h1> 
+
+   <form>
+    <label for="name">Name:</label>
+    <input type="text" id="name" />
+    <br/>
+    <br/>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" />
+    <br/>
+    <br/>
+
+    <label for="Password">Password:</label>
+    <input type="password" id="password" />
+    <br/>
+    <br/>
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"/>Male
+    <input type="radio" name="gender" value="female" />female
+    <br/>
+    <br/> 
+
+    <label>Hobbies:</label>
+    <input type="checkbox" value="reading" /> Reading
+    <input type="checkbox" value="singing" /> Singing
+    <input type="checkbox" value="dancing" />Dancing
+    <input type="checkbox" value="gardening" />Gardening
+    <br/>
+    <br/>
+
+    <label for="city">City:</label>
+    <select id="city">
+     <option value=""> --Select--
+        <option value="Delhi">Delhi</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Imphal">Imphal</option>
+        <option value="Kolkata">Kolkata</option>
+
+     </option>
+    </select>
+    <br/>
+    <br/>
+
+<label for="message">Message:</label>
+<textarea id="message" rows="4"></textarea>
+<br/>
+<br/>
+<button type="submit">Register</button>
+   </form>
+</body>
+</html>
